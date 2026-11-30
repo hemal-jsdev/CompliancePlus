@@ -25,7 +25,7 @@ export const Route = createFileRoute("/")({
 const services = [
   {
     title: "Client & Matter Due Diligence",
-    body: "Support with client onboarding, ownership and control analysis, risk-factor identification, CDD review, PEP/Negative Media/Sacntion screening, and structured escalation.",
+    body: "Support with client onboarding, ownership and control analysis, risk-factor identification, CDD review, PEP/Negative Media/Sanction screening, and structured escalation.",
   },
   {
     title: "Periodic & Event-Driven Reviews",
